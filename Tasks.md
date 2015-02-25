@@ -3,7 +3,7 @@ Now it's time to change the future and to disrupt the present. We are appealing 
 ISOHUNT TEAM BRINGS $100,000 TO THE DEVELOPMENT OF THE OLDPIRATEBAY.ORG
 The fate of this project is in the hands of the community - in your hands!
 
-[Make a module to follow/unfollow users' torrents. Earn $150!](https://github.com/isohuntto/openbay/wiki/A-module-to-follow-users'-torrents.-Earn-$150!)
+[Make a module to follow users' torrents. Earn $150!](https://github.com/isohuntto/openbay/wiki/Make-a-module-to-follow-users'-torrents.-Earn-$150!)
 
 [Make a widget to choose a language of content. Earn $500!](https://github.com/isohuntto/openbay/wiki/Make-a-widget-to-choose-a-language-of-content.-Earn-$500!)
 
