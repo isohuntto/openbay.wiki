@@ -2,4 +2,4 @@
 
 [Sphinx installation guide](https://github.com/isohuntto/openbay/wiki/sphinx)
 
-[https://github.com/isohuntto/openbay/wiki/Tasks](Tasks)
+[Tasks](https://github.com/isohuntto/openbay/wiki/Tasks)
