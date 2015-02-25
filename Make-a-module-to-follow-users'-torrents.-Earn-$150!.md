@@ -33,4 +33,5 @@ How the winner will be chosen?:
 First 5 pull requests, matching all the requirements completely will be candidates to win
 We will choose the best UX
 We will evaluate the code quality
-[https://oldpiratebay.org/100k/developers/1](More info)
+
+[More info](https://oldpiratebay.org/100k/developers/1)
