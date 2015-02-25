@@ -1,7 +1,7 @@
-Deadline: 26.02.2015
-Winner announcement date: 28.02.2015
+Deadline: 26.02.2015 <br>
+Winner announcement date: 28.02.2015<br>
 
-Make a module which allows registered users to follow/unfollow users’ torrents. Also it allows to see all torrents uploaded by the user. Make a feed of torrents uploaded by the user recently. Make a module allowing users to follow each other’s uploads.
+Make a module which allows registered users to follow/unfollow users’ torrents. Also it allows to see all torrents uploaded by the user. Make a feed of torrents uploaded by the user recently. Make a module allowing users to follow each other’s uploads.<br>
 
 Main features:
 Follow/unfollow commands should be triggered by url like http://oldpiratebay.org/following/johndoe/;
