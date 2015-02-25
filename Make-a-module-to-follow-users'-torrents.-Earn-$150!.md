@@ -14,7 +14,7 @@ Make a module which allows registered users to follow/unfollow users’ torrents
 * Make a single module. Use as less other modules interactions as you can.
 * It has to be a cross-platform and cross-browser solution
 * It supposed to work with high load website so if your scripts needs many data access, use caching.
-* Our server provides < 200 ms page generation speed. Server configuration speed is below.
+* Our server provides < 200 ms page generation speed. Server configuration speed is below.<br>
 **Software and libs:**<br>
 PHP 5.5.16 with handlersocket, redis (from pecl), timezonedb modules.<br>
 Percona 5.5.40<br>
